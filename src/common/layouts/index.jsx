@@ -123,7 +123,7 @@ const Layout = () => {
 
                 <div className="flex h-[40px] items-center gap-x-4 bg-[#f9c000] sm:gap-x-6 sm:px-6 lg:px-8">
                     {/*<img onClick={() => navigate('/', {replace: true})} src={logo} alt="Logo" className="h-[100px] mt-[40px] shadow"/>*/}
-                    <button type="button" className="-m-2.5 p-2.5 text-gray-700 lg:hiddens" onClick={() => setSidebarOpen(true)}>
+                    <button type="button" className="-m-2.5 p-2.5 text-gray-700 lg:hidden" onClick={() => setSidebarOpen(true)}>
                         <span className="sr-only">Open sidebar</span>
                         <Bars3Icon className="h-6 w-6" aria-hidden="true"/>
                     </button>
