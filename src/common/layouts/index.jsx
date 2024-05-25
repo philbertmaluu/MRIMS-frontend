@@ -57,7 +57,7 @@ const Layout = () => {
             <header className="sticky top-0 z-40 h-[100px] shrink-0 border-b border-gray-200 shadow-sm">
                 <div className="flex h-[60px] items-center gap-x-4 bg-[#902d30] sm:gap-x-6 sm:px-6 lg:px-8">
                     <div className="relative space-x-5 flex flex-1 items-center font-bold">
-                        <img onClick={() => navigate('/', {replace: true})} src={logo} alt="Logo" className="h-[100px] mt-[40px] shadow"/>
+                        {/*<img onClick={() => navigate('/', {replace: true})} src={logo} alt="Logo" className="h-[100px] mt-[40px] shadow"/>*/}
                         <div className="brand-name">
                             <Link to={'/'} className="flex text-white flex-col md:flex-row md:space-x-2 -space-y-1 md:space-y-0">
                                 <span className="text-sm md:text-xl">SYSTEM NAME</span>
@@ -120,9 +120,10 @@ const Layout = () => {
                         </Menu>
                     </div>
                 </div>
+
                 <div className="flex h-[40px] items-center gap-x-4 bg-[#f9c000] sm:gap-x-6 sm:px-6 lg:px-8">
-                    <button type="button" className="-m-2.5 p-2.5 text-gray-700 lg:hidden"
-                            onClick={() => setSidebarOpen(true)}>
+                    {/*<img onClick={() => navigate('/', {replace: true})} src={logo} alt="Logo" className="h-[100px] mt-[40px] shadow"/>*/}
+                    <button type="button" className="-m-2.5 p-2.5 text-gray-700 lg:hiddens" onClick={() => setSidebarOpen(true)}>
                         <span className="sr-only">Open sidebar</span>
                         <Bars3Icon className="h-6 w-6" aria-hidden="true"/>
                     </button>
@@ -134,7 +135,7 @@ const Layout = () => {
             </header>
 
             <div className="min-h-[calc(100vh-100px)] mx-auto max-w-[97%]">
-                <Transition show={sidebarOpen}>
+            <Transition show={sidebarOpen}>
                     <Dialog className="relative z-50 lg:hidden" onClose={setSidebarOpen}>
                         <TransitionChild
                             enter="transition-opacity ease-linear duration-300"
