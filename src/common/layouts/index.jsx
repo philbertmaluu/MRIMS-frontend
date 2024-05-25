@@ -23,6 +23,8 @@ import {
 } from '@heroicons/react/24/outline'
 import {ChevronDownIcon} from '@heroicons/react/20/solid'
 import Breadcrumb from "./breadcrumb.jsx";
+import {Link, useNavigate} from "react-router-dom";
+import logo from '../../assets/images/logo.png';
 
 const navigation = [
     {name: 'Dashboard', href: '#', icon: HomeIcon, current: true},
@@ -48,13 +50,23 @@ function classNames(...classes) {
 
 const Layout = () => {
     const [sidebarOpen, setSidebarOpen] = useState(false)
+    const navigate = useNavigate();
 
     return (
         <div className="bg-gray-50 ">
             <header className="sticky top-0 z-40 h-[100px] shrink-0 border-b border-gray-200 shadow-sm">
                 <div className="flex h-[60px] items-center gap-x-4 bg-[#902d30] sm:gap-x-6 sm:px-6 lg:px-8">
-                    <div className="relative flex flex-1 items-center font-bold">
-                        LOGO
+                    <div className="relative space-x-5 flex flex-1 items-center font-bold">
+                        <img onClick={() => navigate('/', {replace: true})} src={logo} alt="Logo" className="h-[100px] mt-[40px] shadow"/>
+                        <div className="brand-name">
+                            <Link to={'/'} className="flex text-white flex-col md:flex-row md:space-x-2 -space-y-1 md:space-y-0">
+                                <span className="text-sm md:text-xl">SYSTEM NAME</span>
+                                <span className="text-sm md:text-xl flex flex-row md:space-x-2">
+                                    <span className="hidden md:block"> - </span>
+                                    <span>Module Name</span>
+                                </span>
+                            </Link>
+                        </div>
                     </div>
                     <div className="flex items-center gap-x-4 lg:gap-x-6">
                         <button type="button" className="-m-2.5 p-2.5 text-gray-400 hover:text-gray-500">
@@ -72,11 +84,11 @@ const Layout = () => {
                                     alt=""
                                 />
                                 <span className="hidden lg:flex lg:items-center">
-                      <span className="ml-4 text-sm font-semibold leading-6 text-gray-900" aria-hidden="true">
-                        Tom Cook
-                      </span>
-                      <ChevronDownIcon className="ml-2 h-5 w-5 text-gray-400" aria-hidden="true"/>
-                    </span>
+                                    <span className="ml-4 text-sm font-semibold leading-6 text-white" aria-hidden="true">
+                                        Tom Cook
+                                    </span>
+                                    <ChevronDownIcon className="ml-2 h-5 w-5 text-gray-400" aria-hidden="true"/>
+                                </span>
                             </MenuButton>
                             <Transition
                                 enter="transition ease-out duration-100"
