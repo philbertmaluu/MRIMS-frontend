@@ -7,6 +7,8 @@ import { useQuery } from "@tanstack/react-query";
  *
  * @param {Function} callback - The function to fetch data.
  * @param {string} referKey - A unique identifier for the cached data.
+ * @param staleTime - A time in milliseconds use to invalidate the cached data
+ * @param gcTime - The time in milliseconds used to initiate a new fetch
  * @returns {Object} An object containing the query status, fetch status, data, and error.
  * @example Usage of status and fetchStatus
  *     status === 'pending - The query has no data yet ;
@@ -16,16 +18,16 @@ import { useQuery } from "@tanstack/react-query";
  *    fetchStatus === 'idle - The query is not doing anything at the moment ;
  *    fetchStatus === 'paused - The query wanted to fetch, but it is paused ;
  */
-export function useFetcher(callback = () => {}, referKey = "key") {
+export function useFetcher(callback = () => {}, referKey = "key", staleTime=1000 * 60 * 60, gcTime=1000 * 60 * 60) {
     const { data, error, status, fetchStatus } = useQuery({
         queryKey: [referKey],
         queryFn: async () => {
             const response = await callback();
             return response.data;
         },
-        staleTime: 1000 * 60 * 60,
-        refetchInterval: 1000 * 60 * 60,
-        gcTime: 1000 * 60 * 60
+        staleTime: staleTime,
+        gcTime: gcTime,
+        retry: 3
     });
 
     return {
