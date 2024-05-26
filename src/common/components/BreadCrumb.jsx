@@ -5,9 +5,9 @@ const pages = [
     {name: 'Project Nero', href: '#', current: true},
 ]
 
-export default function Breadcrumb() {
+export default function BreadCrumb() {
     return (
-        <nav className="flex mb-5" aria-label="Breadcrumb">
+        <nav className="flex mb-5" aria-label="BreadCrumb">
             <ol role="list" className="flex space-x-4 rounded-md bg-white px-6 shadow">
                 <li className="flex">
                     <div className="flex items-center">

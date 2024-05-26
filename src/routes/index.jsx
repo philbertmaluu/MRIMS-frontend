@@ -1,5 +1,5 @@
 import {useRoutes} from 'react-router-dom';
-import Layout from "../common/layouts/index.jsx";
+import Layout from "../common/layouts/MainLayout.jsx";
 
 export default function AppRoutes() {
     return useRoutes([
