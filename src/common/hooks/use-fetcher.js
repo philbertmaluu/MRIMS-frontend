@@ -23,6 +23,9 @@ export function useFetcher(callback = () => {}, referKey = "key") {
             const response = await callback();
             return response.data;
         },
+        staleTime: 1000 * 60 * 60,
+        refetchInterval: 1000 * 60 * 60,
+        gcTime: 1000 * 60 * 60
     });
 
     return {
