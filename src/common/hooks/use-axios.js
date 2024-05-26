@@ -1,6 +1,6 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
-import axiosInstance from '../../api/base.js';
-import { getToken } from '../../api/handlers.js';
+import axiosInstance from '../api/base.js';
+import { getToken } from '../api/handlers.js';
 
 const cache = {};
 

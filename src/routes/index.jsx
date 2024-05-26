@@ -6,6 +6,7 @@ export default function AppRoutes() {
         {
             path: '/',
             element: <Layout/>
-        }
+        },
+
     ]); // Register routes here
 }
