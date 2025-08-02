@@ -78,8 +78,9 @@ const Layout = () => {
                                             </button>
                                         </div>
                                     </TransitionChild>
+                                    
                                     {/* Sidebar component, swap this element with another sidebar if you like */}
-                                    <div className="flex grow flex-col gap-y-5 overflow-y-auto bg-indigo-600 px-6 pb-4">
+                                    <div className="flex grow flex-col gap-y-5 overflow-y-auto bg-[#902d30] px-6 pb-4">
                                         <div className="flex h-16 shrink-0 items-center">
                                             <img className="h-8 w-auto"
                                                  src="https://tailwindui.com/img/logos/mark.svg?color=white"
@@ -94,7 +95,7 @@ const Layout = () => {
                                                                 <a
                                                                     href={item.href}
                                                                     className={classNames(
-                                                                        item.current ? 'bg-indigo-700 text-white' : 'text-gray-500 hover:text-white hover:bg-indigo-700',
+                                                                        item.current ? 'bg-[#902d30] text-white' : 'text-gray-500 hover:text-white hover:bg-[#902d30]',
                                                                         'group flex gap-x-3 rounded-md p-2 text-sm leading-6 font-semibold'
                                                                     )}
                                                                 >
@@ -121,7 +122,7 @@ const Layout = () => {
                                                                 <a
                                                                     href={team.href}
                                                                     className={classNames(
-                                                                        team.current ? 'bg-indigo-700 text-white' : 'text-gray-500 hover:text-white hover:bg-indigo-700',
+                                                                        team.current ? 'bg-[#902d30] text-white' : 'text-gray-500 hover:text-white hover:bg-[#902d30]',
                                                                         'group flex gap-x-3 rounded-md p-2 text-sm leading-6 font-semibold'
                                                                     )}
                                                                 >
@@ -138,7 +139,7 @@ const Layout = () => {
                                                 <li className="mt-auto">
                                                     <a
                                                         href="#"
-                                                        className="group -mx-2 flex gap-x-3 rounded-md p-2 text-sm font-semibold leading-6 text-gray-500 hover:bg-indigo-700 hover:text-white"
+                                                        className="group -mx-2 flex gap-x-3 rounded-md p-2 text-sm font-semibold leading-6 text-gray-500 hover:bg-[#902d30] hover:text-white"
                                                     >
                                                         <Cog6ToothIcon
                                                             className="h-6 w-6 shrink-0 text-gray-500 group-hover:text-white"
@@ -168,7 +169,7 @@ const Layout = () => {
                                                 <a
                                                     href={item.href}
                                                     className={classNames(
-                                                        item.current ? 'bg-indigo-700 text-white' : 'text-gray-500 hover:text-white hover:bg-indigo-700',
+                                                        item.current ? 'bg-[#902d30] text-white' : 'text-gray-500 hover:text-white hover:bg-[#902d30]',
                                                         'group flex gap-x-3 rounded-md p-2 text-sm leading-6 font-semibold'
                                                     )}
                                                 >
@@ -190,7 +191,7 @@ const Layout = () => {
                                                 <a
                                                     href={team.href}
                                                     className={classNames(
-                                                        team.current ? 'bg-indigo-700 text-white' : 'text-gray-500 hover:text-white hover:bg-indigo-700',
+                                                        team.current ? 'bg-[#902d30] text-white' : 'text-gray-500 hover:text-white hover:bg-[#902d30]',
                                                         'group flex gap-x-3 rounded-md p-2 text-sm leading-6 font-semibold'
                                                     )}
                                                 >
@@ -206,7 +207,7 @@ const Layout = () => {
                                 </li>
                                 <li className="mt-auto">
                                     <a href="#"
-                                       className="group -mx-2 flex gap-x-3 rounded-md p-2 text-sm font-semibold leading-6 bg-indigo-700 text-white">
+                                            className="group -mx-2 flex gap-x-3 rounded-md p-2 text-sm font-semibold leading-6 bg-[#902d30] text-white">
                                         <Cog6ToothIcon className="h-6 w-6 shrink-0 text-white" aria-hidden="true"/>
                                         Settings
                                     </a>

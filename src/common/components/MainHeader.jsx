@@ -26,7 +26,7 @@ const MainHeader = () => {
                   />
                 </Link>
                 <span className="text-[14px] max-w-[200px] lg:text-xl flex items-center lg:whitespace-nowrap h-[60px] font-medium text-white">
-                  <h2>FINANCIAL MANAGEMENT SYSTEM (FMS)</h2>
+                  <h2>FIELD STUDENTS MANAGEMENT SYSTEM (FSMS)</h2>
                 </span>
               </div>
             </div>
